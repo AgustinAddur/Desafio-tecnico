@@ -19,3 +19,7 @@ Armé el informe en dos páginas usando medidas DAX para calcular Adopción Prom
 
 1. **Resumen:** muestra los KPIs generales arriba, filtros por mes, área, sede y módulo, la evolución mensual de adopción vs. tickets, el ranking por área, una matriz por módulo con formato condicional y la distribución de NPS.
 2. **Hallazgos:** tiene la tabla de comentarios filtrable por área, módulo y categoría NPS (resaltando los casos con más tickets) acompañada de un resumen con las conclusiones principales.
+
+para ejecutar el scipt:
+pip install pandas numpy
+python limpieza_datos.py
