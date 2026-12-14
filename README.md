@@ -1,3 +1,8 @@
+## Aclaracion importante.
+Aclaracion importante, este codigo originalmente fue pensado en python ya que es el lenguaje con el que tengo mas practica y mas afinidad, el codigo de javascript
+lo realice convirtiendolo atravez de la herramienta Claude, creo que es importante esta aclaracion, ya que si bien conosco los fundamentos de js, no es el lenguaje 
+con el que programa ni hice las practicas. Aclarado esto, viene la explicacion del codigo.
+
 ## 1. Limpieza de datos en Python
 
 El archivo crudo (`pulso_adopcion_crudo.csv`) venía con 62 filas y varios problemas típicos de carga manual. El script se encarga de dejarlo listo en `pulso_adopcion_limpio.csv` (60 respuestas únicas):
